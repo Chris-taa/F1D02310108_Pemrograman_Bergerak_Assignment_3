@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NusaPersona</string>
+
+    <string-array name="prodi_array">
+        <item>Pilih Program Studi</item>
+        <item>Teknik Informatika</item>
+        <item>Teknik Arsitektur</item>
+        <item>Teknik Industri</item>
+        <item>Teknik Elektro</item>
+        <item>Teknik Mesin</item>
+    </string-array>
+</resources>

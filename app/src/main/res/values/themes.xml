@@ -1,0 +1,8 @@
+<resources>
+    <style name="Base.Theme.NusaPersona" parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="colorPrimary">#00A896</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.NusaPersona" parent="Base.Theme.NusaPersona" />
+</resources>
